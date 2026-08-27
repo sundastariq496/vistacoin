@@ -1,0 +1,138 @@
+.bg_dark{
+    background-color: #102651 !important;
+}
+
+.content1{
+    float: left;
+    padding: 0 90px;
+    width: 100%;
+}
+
+.card-header{
+    background-color: #fc9842 !important;
+    background-image: linear-gradient(315deg, #fc9842 0%, #fe5f75 74%) !important;
+    color: white;
+}
+
+.wallet{
+    background: radial-gradient(at top left, #4a50a0, #2e3154);
+    height: 255px;
+}
+
+.wallet_num{
+    font-size: 70px;
+    margin-top: 33px;
+}
+
+.buttons{
+    background: #20a8d8;
+    /* float: left; */
+    /* box-shadow: 0 0 1px #ccc; */
+    -webkit-transition: all 0.5s ease-in-out;
+    border: 0px;
+    color: #fff;
+}
+
+.buttons img{
+   float: left;
+}
+  
+.btn-change1,.btn-change2,.btn-change3,.btn-change4{
+    height: 85px;
+    /* width: 245px; */
+    background: transparent;
+    float: left;
+    border:0px;
+    color:#fff;
+    box-shadow: 0 0 1px #ccc;
+    -webkit-transition-duration: 0.5s;
+    -webkit-transition-timing-function: ease-out;
+    -webkit-box-shadow: 0px 0px 0 0 #31708f inset , 0px 0px 0 #31708f inset;
+}
+
+.btn-change1:hover{
+    box-shadow: 0 0 0 45px #31708f  inset;
+    -webkit-transform: scale(1);
+}
+
+.btn-change3:hover{
+        box-shadow: 0 0 0 45px #f86c6b  inset;
+        -webkit-transform: scale(1);
+}
+
+.btn-change2:hover{
+    box-shadow: 0 0 0 45px  #f1a315  inset;
+    -webkit-transform: scale(1);
+}
+
+.btn-change4:hover{
+    box-shadow: 0 0 0 45px #2d8fac inset;
+    -webkit-transform: scale(1);
+}
+
+.table-head{
+    background-color: #fc9842 !important;
+    background-image: linear-gradient(315deg, #fc9842 0%, #fe5f75 74%) !important;
+    color: white;
+}
+
+
+@media (max-width: 575.99px){   
+.content1{
+    float: left;
+    padding: 0 25px;
+    width: 100%;
+}
+}
+
+/* .nav-item {
+    font-family: 'Poppins', sans-serif;
+    float: left;
+    position: relative;
+    padding: 2px 5px;
+    overflow: hidden;
+    letter-spacing: 0.8px;
+  }
+  
+  .nav-item::after {
+    background-color: #fc9842 !important;
+    background-image: linear-gradient(315deg, #fc9842 0%, #fe5f75 74%) !important;
+    content: "";
+    width: 0;
+    height: 3px;
+    left: 0;
+    bottom: 0;
+    transition: width 0.35s ease 0s;
+    position: absolute;
+  } */
+
+  .nav-item.active>.nav-link {
+    background-color: rgba(0,0,0,0) !important;
+}
+
+.nav-link{
+    color: #fff !important;
+}
+
+.navbar .navbar-nav li.active {
+    color: orange !important;
+}
+
+.navbar .navbar-nav > .active > a > i,
+.navbar .navbar-nav > .active > a > i:focus,
+.navbar .navbar-nav > .active > a > i:hover{
+  color:#f86c6b !important;
+}
+
+  /* .navbar .navbar-nav li:hover,
+  .navbar .navbar-nav li:hover::after{
+    background-color: #fc9842 !important;
+    background-image: linear-gradient(315deg, #fc9842 0%, #fe5f75 74%) !important;
+    content: "";
+    width: 3;
+    height: 1px;
+    right: 0;
+    bottom: 0;
+    transition: width 0.35s ease 0s;
+    position: absolute; 
+} */
